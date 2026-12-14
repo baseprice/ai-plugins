@@ -1,0 +1,18 @@
+{
+  "name": "baseprice",
+  "displayName": "BasePrice",
+  "version": "1.0.0",
+  "description": "Connect BasePrice to audit App Store and Google Play price drift, simulate PPP localization strategies, benchmark competitors, analyze RevenueCat metrics, and draft or publish global price updates.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Audit my BasePrice projects for price drift or stale store syncs",
+    "Compare my subscription prices in LATAM and SEA against competitors and RevenueCat metrics",
+    "Simulate switching my yearly plan to Big Mac PPP with .99 charming across my top 15 markets"
+  ],
+  "author": {
+    "name": "BasePrice",
+    "url": "https://baseprice.io"
+  },
+  "homepage": "https://baseprice.io/docs/getting-started/ai-connectors-mcp",
+  "repository": "https://github.com/baseprice/ai-plugins"
+}

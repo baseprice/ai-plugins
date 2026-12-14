@@ -1,0 +1,24 @@
+{
+  "name": "baseprice",
+  "description": "Manage and optimize global App Store & Google Play pricing with BasePrice: audit price drift, simulate PPP strategies, benchmark competitors, analyze RevenueCat metrics, draft localized price updates, and optionally publish live.",
+  "version": "1.0.0",
+  "author": {
+    "name": "BasePrice",
+    "url": "https://baseprice.io"
+  },
+  "homepage": "https://baseprice.io/docs/getting-started/ai-connectors-mcp",
+  "repository": "https://github.com/baseprice/ai-plugins",
+  "license": "MIT",
+  "keywords": [
+    "baseprice",
+    "pricing",
+    "ppp",
+    "app-store",
+    "google-play",
+    "subscriptions",
+    "iap",
+    "localization",
+    "revenuecat",
+    "mcp"
+  ]
+}

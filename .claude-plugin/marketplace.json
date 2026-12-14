@@ -1,0 +1,40 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "baseprice",
+  "owner": {
+    "name": "BasePrice",
+    "email": "support@baseprice.io"
+  },
+  "metadata": {
+    "description": "Official BasePrice AI plugins for App Store & Google Play global pricing intelligence, PPP localization, drift detection, and store publishing.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "baseprice",
+      "source": "./",
+      "description": "Manage and optimize global App Store & Google Play pricing with BasePrice: audit price drift, simulate PPP strategies, benchmark competitors, analyze RevenueCat metrics, draft localized price updates, and optionally publish live.",
+      "version": "1.0.0",
+      "author": {
+        "name": "BasePrice",
+        "url": "https://baseprice.io"
+      },
+      "homepage": "https://baseprice.io/docs/getting-started/ai-connectors-mcp",
+      "repository": "https://github.com/baseprice/ai-plugins",
+      "license": "MIT",
+      "category": "productivity",
+      "keywords": [
+        "baseprice",
+        "pricing",
+        "ppp",
+        "app-store",
+        "google-play",
+        "subscriptions",
+        "iap",
+        "localization",
+        "revenuecat",
+        "mcp"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "baseprice-mcp": {
+      "type": "http",
+      "url": "https://app.baseprice.io/mcp"
+    }
+  }
+}

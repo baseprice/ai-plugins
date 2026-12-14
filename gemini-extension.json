@@ -1,0 +1,11 @@
+{
+  "name": "baseprice",
+  "version": "1.0.0",
+  "description": "Connect Gemini CLI to BasePrice for global App Store & Google Play pricing intelligence, PPP simulation, drift audits, and reviewed price updates.",
+  "mcpServers": {
+    "baseprice-mcp": {
+      "description": "BasePrice Remote MCP Server (OAuth 2.1 / Bearer PAT)",
+      "httpUrl": "https://app.baseprice.io/mcp"
+    }
+  }
+}
