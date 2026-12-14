@@ -28,7 +28,7 @@ Analyze global App Store & Google Play pricing, audit price drift, simulate PPP 
 Install directly as a plugin marketplace:
 ```bash
 /plugin marketplace add baseprice/ai-plugins
-/plugin install baseprice@baseprice
+/plugin install baseprice-io@baseprice
 ```
 Or add the remote MCP server directly:
 ```bash

@@ -11,7 +11,7 @@
   },
   "plugins": [
     {
-      "name": "baseprice",
+      "name": "baseprice-io",
       "source": "./",
       "description": "Manage and optimize global App Store & Google Play pricing with BasePrice: audit price drift, simulate PPP strategies, benchmark competitors, analyze RevenueCat metrics, draft localized price updates, and optionally publish live.",
       "version": "1.0.0",
