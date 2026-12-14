@@ -29,7 +29,7 @@
     "shortDescription": "App Store & Play pricing tool",
     "longDescription": "Connect BasePrice to inspect App Store and Google Play prices across 175+ storefronts, audit store price drift, simulate PPP strategies (Big Mac, Netflix, World Bank PPP, GDP-Adjusted), benchmark competitors, review RevenueCat metrics, draft localized price updates, and optionally publish live with 2-step confirmation.",
     "developerName": "Olyndo Ltd",
-    "category": "Business",
+    "category": "Finance",
     "capabilities": [
       "Interactive",
       "Read",
