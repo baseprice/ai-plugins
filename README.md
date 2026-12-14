@@ -86,7 +86,7 @@ AI connectors can **never** access App Store Connect / Google Play / RevenueCat 
 - **Settings & Token Management:** https://app.baseprice.io/settings
 - **Privacy Policy:** https://baseprice.io/privacy
 - **Terms of Service:** https://baseprice.io/terms
-- **Support:** support@baseprice.io
+- **Support:** hello@baseprice.io
 
 ## License
 
